@@ -1,0 +1,12 @@
+order_id,product,city,is_weekend,week_of_month,unit_price_pkr,actual,predicted,prob_large,pattern,proposed_fix
+ORD-197,Usb Cable,Lahore,Yes,Week 4,650.0,1,0,0.18868740883097954,Low-price USB cable orders,"Collect pre-purchase basket intent, bundle interest and promotion exposure."
+ORD-021,Mouse,Lahore,No,Week 4,1400.0,1,0,0.1471639569171732,Mouse orders with weak positive signal,Collect customer type (retail or reseller) and prior order-size history.
+ORD-171,Keyboard,Karachi,Yes,Week 4,2600.0,1,0,0.1926857959909111,Keyboard orders missed at default threshold,Collect business-account status and planned bulk-purchase or quote information.
+ORD-061,Keyboard,Islamabad,Yes,Week 2,2450.0,1,0,0.47730853474019846,Keyboard orders missed at default threshold,Collect business-account status and planned bulk-purchase or quote information.
+ORD-057,Mouse,Multan,Yes,Week 1,1350.0,1,0,0.17158066981074122,Mouse orders with weak positive signal,Collect customer type (retail or reseller) and prior order-size history.
+ORD-014,Usb Cable,Islamabad,No,Week 3,550.0,1,0,0.2591352515924141,Low-price USB cable orders,"Collect pre-purchase basket intent, bundle interest and promotion exposure."
+ORD-006,Mouse,Multan,No,Week 2,1450.0,1,0,0.15580925146622532,Mouse orders with weak positive signal,Collect customer type (retail or reseller) and prior order-size history.
+ORD-103,Usb Cable,Multan,No,Week 4,600.0,1,0,0.12776632170848104,Low-price USB cable orders,"Collect pre-purchase basket intent, bundle interest and promotion exposure."
+ORD-147,Keyboard,Multan,No,Week 4,2550.0,1,0,0.1775312312723948,Keyboard orders missed at default threshold,Collect business-account status and planned bulk-purchase or quote information.
+ORD-099,Usb Cable,Faisalabad,No,Week 1,500.0,1,0,0.4430226756039856,Low-price USB cable orders,"Collect pre-purchase basket intent, bundle interest and promotion exposure."
+ORD-037,Usb Cable,Lahore,No,Week 4,600.0,1,0,0.20874769324360007,Low-price USB cable orders,"Collect pre-purchase basket intent, bundle interest and promotion exposure."
